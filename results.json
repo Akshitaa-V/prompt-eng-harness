@@ -1,0 +1,171 @@
+{
+  "results": [
+    {
+      "task": "sentiment",
+      "kind": "classification",
+      "style": "zero_shot",
+      "output": "I would say this text is negative.",
+      "keyword_coverage": 1.0,
+      "exact_match_last_line": false,
+      "latency_ms": 0.012
+    },
+    {
+      "task": "sentiment",
+      "kind": "classification",
+      "style": "few_shot",
+      "output": "negative",
+      "keyword_coverage": 1.0,
+      "exact_match_last_line": true,
+      "latency_ms": 0.001
+    },
+    {
+      "task": "sentiment",
+      "kind": "classification",
+      "style": "cot",
+      "output": "Let's break this down. The text says: \"The customer service was incredibly slow and unhelpful.\". Considering the wording and context, the most fitting answer is negative.\nFinal answer: negative",
+      "keyword_coverage": 1.0,
+      "exact_match_last_line": true,
+      "latency_ms": 0.001
+    },
+    {
+      "task": "person_extraction",
+      "kind": "extraction",
+      "style": "zero_shot",
+      "output": "The text mentions Sarah Thompson as the relevant detail.",
+      "keyword_coverage": 1.0,
+      "exact_match_last_line": false,
+      "latency_ms": 0.001
+    },
+    {
+      "task": "person_extraction",
+      "kind": "extraction",
+      "style": "few_shot",
+      "output": "Sarah",
+      "keyword_coverage": 0.5,
+      "exact_match_last_line": false,
+      "latency_ms": 0.001
+    },
+    {
+      "task": "person_extraction",
+      "kind": "extraction",
+      "style": "cot",
+      "output": "Let's break this down. The text says: \"Please schedule a meeting with Sarah Thompson next Tuesday.\". Considering the wording and context, the most fitting answer is Sarah Thompson.\nFinal answer: Sarah Thompson",
+      "keyword_coverage": 1.0,
+      "exact_match_last_line": true,
+      "latency_ms": 0.001
+    },
+    {
+      "task": "intent",
+      "kind": "classification",
+      "style": "zero_shot",
+      "output": "I would say this text is request.",
+      "keyword_coverage": 1.0,
+      "exact_match_last_line": false,
+      "latency_ms": 0.0
+    },
+    {
+      "task": "intent",
+      "kind": "classification",
+      "style": "few_shot",
+      "output": "request",
+      "keyword_coverage": 1.0,
+      "exact_match_last_line": true,
+      "latency_ms": 0.0
+    },
+    {
+      "task": "intent",
+      "kind": "classification",
+      "style": "cot",
+      "output": "Let's break this down. The text says: \"Can you send me the quarterly report by Friday?\". Considering the wording and context, the most fitting answer is request.\nFinal answer: request",
+      "keyword_coverage": 1.0,
+      "exact_match_last_line": true,
+      "latency_ms": 0.001
+    },
+    {
+      "task": "date_extraction",
+      "kind": "extraction",
+      "style": "zero_shot",
+      "output": "The text mentions March 15, 2026 as the relevant detail.",
+      "keyword_coverage": 1.0,
+      "exact_match_last_line": false,
+      "latency_ms": 0.0
+    },
+    {
+      "task": "date_extraction",
+      "kind": "extraction",
+      "style": "few_shot",
+      "output": "March 15, 2026",
+      "keyword_coverage": 1.0,
+      "exact_match_last_line": true,
+      "latency_ms": 0.0
+    },
+    {
+      "task": "date_extraction",
+      "kind": "extraction",
+      "style": "cot",
+      "output": "Let's break this down. The text says: \"The project deadline was moved to March 15, 2026.\". Considering the wording and context, the most fitting answer is March 15, 2026.\nFinal answer: March 15, 2026",
+      "keyword_coverage": 1.0,
+      "exact_match_last_line": true,
+      "latency_ms": 0.001
+    },
+    {
+      "task": "topic",
+      "kind": "classification",
+      "style": "zero_shot",
+      "output": "I would say this text is sports.",
+      "keyword_coverage": 1.0,
+      "exact_match_last_line": false,
+      "latency_ms": 0.0
+    },
+    {
+      "task": "topic",
+      "kind": "classification",
+      "style": "few_shot",
+      "output": "sports",
+      "keyword_coverage": 1.0,
+      "exact_match_last_line": true,
+      "latency_ms": 0.0
+    },
+    {
+      "task": "topic",
+      "kind": "classification",
+      "style": "cot",
+      "output": "Let's break this down. The text says: \"The striker scored a last-minute goal to win the match 2-1.\". Considering the wording and context, the most fitting answer is sports.\nFinal answer: sports",
+      "keyword_coverage": 1.0,
+      "exact_match_last_line": true,
+      "latency_ms": 0.001
+    }
+  ],
+  "summary": [
+    {
+      "task": "sentiment",
+      "best_style": "few_shot",
+      "best_exact_match": true,
+      "best_keyword_coverage": 1.0
+    },
+    {
+      "task": "person_extraction",
+      "best_style": "cot",
+      "best_exact_match": true,
+      "best_keyword_coverage": 1.0
+    },
+    {
+      "task": "intent",
+      "best_style": "few_shot",
+      "best_exact_match": true,
+      "best_keyword_coverage": 1.0
+    },
+    {
+      "task": "date_extraction",
+      "best_style": "few_shot",
+      "best_exact_match": true,
+      "best_keyword_coverage": 1.0
+    },
+    {
+      "task": "topic",
+      "best_style": "few_shot",
+      "best_exact_match": true,
+      "best_keyword_coverage": 1.0
+    }
+  ]
+}
